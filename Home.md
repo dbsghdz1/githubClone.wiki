@@ -1,6 +1,6 @@
-## 🏠 깃허브 클론
+## 🐱 깃허브 클론
 
-## 🧱 아키텍처
+## 🏗️ 아키텍처
 
 > MVVM Input Output parttern
 
