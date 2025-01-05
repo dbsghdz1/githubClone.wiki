@@ -8,11 +8,15 @@
 
 ## 🛠️ 기술 스택
 
-### UIKit
+- [UIKit](https://developer.apple.com/documentation/uikit/)
 
-### RxSwift
+- [RxSwift GitHub](https://github.com/ReactiveX/RxSwift)
 
-### Moya
+- [Moya GitHub](https://github.com/Moya/Moya)
 
-### Tuist
+- [Tuist](https://tuist.io/docs/)
 
+## 문서 정리
+
+- [개발문서](개발문서)
+- [기술문서](기술문서)
